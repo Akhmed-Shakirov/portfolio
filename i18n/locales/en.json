@@ -1,0 +1,178 @@
+{
+  "nav": {
+    "home": "Home",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "hire": "Hire me"
+  },
+  "hero": {
+    "status": "Open to new challenges",
+    "role": "Senior Frontend Team Lead",
+    "specialization": "Vue & Nuxt Specialist",
+    "bio": "Expert in building complex CRM systems, infrastructure monitoring platforms and cross-platform applications — from architecture to production.",
+    "bio_scream": "Developing complex ecosystems... because everyone is a suspect.",
+    "stats": {
+      "years_value": "5+",
+      "years_label": "years of experience",
+      "team_value": "7",
+      "team_label": "team members",
+      "products_value": "10+",
+      "products_label": "products shipped"
+    },
+    "cta": {
+      "experience": "View experience",
+      "copy": "Copy email",
+      "copied": "Copied!"
+    },
+    "badge_years": "5+ years",
+    "scroll": "scroll"
+  },
+  "exp": {
+    "eyebrow": "Career path",
+    "title": "Work experience",
+    "desc": "Strict chronology — from the first commit to Team Lead",
+    "projects_label": "Projects",
+    "jobs": {
+      "bradis": {
+        "role": "Frontend Team Lead",
+        "period": "March 2026 — present",
+        "team": "3 developers",
+        "desc": "Leading a team of 3 frontend developers on the national energy grid monitoring project of Kazakhstan (KEGOC).",
+        "ach": [
+          "Designed a modular real-time architecture for energy grid load monitoring",
+          "Implemented dashboards with interactive charts and an alerting system",
+          "Reduced key page load time by 60% through code splitting and lazy routes",
+          "Established code review standards and Git flow for the team"
+        ]
+      },
+      "avrora": {
+        "role": "Frontend Team Lead",
+        "period": "May 2022 — February 2026",
+        "duration": "3 yr. 11 mo.",
+        "team": "7 developers",
+        "desc": "Grew from Middle Developer to Team Lead in 2 years. Managed two parallel projects and a team of 7 people.",
+        "ach": [
+          "Promoted to Team Lead after 2 years — for architectural initiatives and leadership",
+          "SORM: lawful interception & operational investigation system for government structures",
+          "Kalkan: security index platform for public facilities — schools, hospitals, buildings",
+          "Smart Su: real-time water consumption tracking and metering for subscribers",
+          "Implemented micro-frontend architecture for independent module deployment",
+          "Established mentoring tracks for Junior → Middle developers"
+        ]
+      },
+      "imarketing": {
+        "role": "Frontend Developer",
+        "period": "February 2021 — April 2022",
+        "duration": "1 yr. 3 mo.",
+        "desc": "Development of high-quality corporate websites for major brands. Career start with a focus on performance and visual quality.",
+        "ach": [
+          "Delivered 50+ corporate websites including GreenCity, Duende, Inmarko",
+          "Achieved 90+ Lighthouse score across all performance metrics",
+          "Built CMS integrations for content managers",
+          "Mastered Git flow, Agile/Scrum — joined mature workflows"
+        ]
+      }
+    },
+    "freelance": {
+      "eyebrow": "Ongoing · 2021 — present",
+      "title": "Freelance",
+      "sub": "Cross-platform Developer",
+      "live": "Live",
+      "featured_label": "Featured project",
+      "project_name": "Shell — Gaming Center Suite",
+      "project_desc": "A comprehensive solution for a gaming center chain: three applications on a single codebase.",
+      "note": "I only take highly complex projects — when standard solutions are not enough.",
+      "platforms": {
+        "desktop": "Desktop App",
+        "mobile": "Mobile App",
+        "admin": "Admin + Chat"
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Expertise",
+    "title": "Technical Expertise",
+    "desc": "What I build — from architecture to production",
+    "cards": {
+      "arch": {
+        "label": "01 — Foundation",
+        "title": "Architecture & Frontend Core",
+        "sub": "Scalable, maintainable codebases for long-lived enterprise products.",
+        "items": [
+          { "text": "Nuxt 4 Architecture", "note": "App Dir, Islands, Server Components" },
+          { "text": "Vue 3 (Composition API)", "note": "Composables, provide/inject, directives" },
+          { "text": "Advanced Pinia Patterns", "note": "Setup stores, cross-module sync, persist" },
+          { "text": "TypeScript", "note": "Strict mode, generics, type-safe APIs" }
+        ]
+      },
+      "solutions": {
+        "label": "02 — Value",
+        "title": "Enterprise Solutions",
+        "sub": "Domain-specific systems that handle real-world complexity at scale.",
+        "items": [
+          { "text": "High-load Dashboards", "note": "WebSocket, live charts, alerting" },
+          { "text": "Resource Monitoring Systems", "note": "KEGOC energy · Smart Su water" },
+          { "text": "Internal CRM / ERP Systems", "note": "Complex workflows, bulk operations" },
+          { "text": "Role-based Security (SORM)", "note": "Guard routes, permission layers" }
+        ]
+      },
+      "cross": {
+        "label": "03 — Beyond Browser",
+        "title": "Cross-Platform",
+        "sub": "One codebase philosophy — desktop, mobile and web from the same source.",
+        "items": [
+          { "text": "Desktop Apps (Tauri + Rust/Vue)", "note": "Native OS APIs, auto-updater" },
+          { "text": "Mobile (Ionic / Capacitor)", "note": "iOS & Android from Vue codebase" },
+          { "text": "PWA Integration", "note": "Offline, push, installable" }
+        ]
+      },
+      "lead": {
+        "label": "04 — Engineering Culture",
+        "title": "Leadership",
+        "sub": "Building teams and infrastructure that ship reliably, every time.",
+        "items": [
+          { "text": "Team Lead (Managing 7+ devs)", "note": "Bradis Telecom · Avrora Holding" },
+          { "text": "Mentoring & Code Review", "note": "Junior → Middle growth tracks" },
+          { "text": "CI/CD & Infrastructure", "note": "GitHub Actions, Docker, auto-deploy" },
+          { "text": "Architecture Planning", "note": "Micro-frontend, monorepo, ADRs" }
+        ]
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "desc": "Open to Team Lead positions, complex freelance projects and technical collaborations",
+    "direct_title": "Direct contact",
+    "email_label": "Email",
+    "copy": "Copy",
+    "copied": "Copied",
+    "status_title": "Open to opportunities",
+    "status_sub": "I respond within 24 hours",
+    "form_title": "Send a message",
+    "form": {
+      "name_label": "Your name",
+      "name_placeholder": "First Last",
+      "email_label": "Email",
+      "email_placeholder": "you{'@'}example.com",
+      "subject_label": "Subject",
+      "subject_optional": "(optional)",
+      "subject_placeholder": "Team Lead / Project / Collaboration",
+      "message_label": "Message",
+      "message_placeholder": "Tell me more…",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "submitted": "Sent!",
+      "success": "Sent! I'll reply within 24 hours."
+    },
+    "errors": {
+      "name": "Name must be at least 2 characters",
+      "email": "Please enter a valid email",
+      "message": "Message must be at least 10 characters",
+      "server": "Failed to send. Please try again or contact me directly."
+    },
+    "footer": "Shakirov Ahmed Bayrambaevich · Built with Nuxt 4 + Tailwind",
+    "available": "Available for hire"
+  }
+}

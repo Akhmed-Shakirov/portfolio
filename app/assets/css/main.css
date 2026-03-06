@@ -1,0 +1,593 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design tokens ─────────────────────────────────────── */
+:root,
+[data-theme="default"] {
+  --bg:          #050505;
+  --bg-2:        #0b0b12;
+  --bg-3:        #0f0f1a;
+  --glass:       rgba(8, 8, 20, 0.82);
+  --glass-hover: rgba(12, 12, 28, 0.88);
+  --border:      rgba(255,255,255,0.07);
+  --border-glow: rgba(139,92,246,0.35);
+  --purple:      #8b5cf6;
+  --purple-dim:  rgba(139,92,246,0.18);
+  --teal:        #2dd4bf;
+  --teal-dim:    rgba(45,212,191,0.15);
+  --amber:       #f59e0b;
+  --pink:        #ec4899;
+  --text-1:      #f1f5f9;
+  --text-2:      rgba(241,245,249,0.6);
+  --text-3:      rgba(241,245,249,0.3);
+  --radius-card: 18px;
+  --radius-pill: 100px;
+  --blur-glass:  20px;
+  --orb-1:       rgba(139,92,246,0.35);
+  --orb-2:       rgba(45,212,191,0.25);
+  --accent:      #8b5cf6;
+  --accent-2:    #2dd4bf;
+  /* ── Unified accent system ── */
+  --accent-color: #2dd4bf;
+  --accent-rgb:   45,212,191;
+  --button-bg:    linear-gradient(135deg, #8b5cf6, #2dd4bf);
+  --text-glow:    rgba(45,212,191,0.5);
+}
+
+/* ── Winter (New Year) ─────────────────────────────────── */
+[data-theme="winter"] {
+  --bg:          #050d1a;
+  --bg-2:        #071428;
+  --bg-3:        #091832;
+  --glass:       rgba(5, 18, 42, 0.85);
+  --glass-hover: rgba(7, 24, 56, 0.90);
+  --border:      rgba(148,219,255,0.10);
+  --border-glow: rgba(96,165,250,0.45);
+  --purple:      #60a5fa;
+  --purple-dim:  rgba(96,165,250,0.18);
+  --teal:        #a5f3fc;
+  --teal-dim:    rgba(165,243,252,0.12);
+  --amber:       #bae6fd;
+  --pink:        #7dd3fc;
+  --text-1:      #e0f2fe;
+  --text-2:      rgba(224,242,254,0.6);
+  --text-3:      rgba(224,242,254,0.3);
+  --orb-1:       rgba(96,165,250,0.30);
+  --orb-2:       rgba(165,243,252,0.20);
+  --accent:      #60a5fa;
+  --accent-2:    #a5f3fc;
+  /* ── Unified accent system ── */
+  --accent-color: #60a5fa;
+  --accent-rgb:   96,165,250;
+  --button-bg:    linear-gradient(135deg, #3b82f6, #a5f3fc);
+  --text-glow:    rgba(96,165,250,0.5);
+}
+
+/* ── Spring (Early Awakening) ─────────────────────────── */
+[data-theme="spring"] {
+  --bg:          #0a0a0f;
+  --bg-2:        #0e0e17;
+  --bg-3:        #13121e;
+  --glass:       rgba(14, 10, 22, 0.82);
+  --glass-hover: rgba(22, 16, 34, 0.88);
+  --border:      rgba(255,183,213,0.09);
+  --border-glow: rgba(255,155,185,0.42);
+  --purple:      #ff9ebf;
+  --purple-dim:  rgba(255,158,191,0.18);
+  --teal:        #aaf0d1;
+  --teal-dim:    rgba(170,240,209,0.14);
+  --amber:       #fffacd;
+  --pink:        #ffd1dc;
+  --text-1:      #fdf4f8;
+  --text-2:      rgba(253,244,248,0.62);
+  --text-3:      rgba(253,244,248,0.32);
+  --orb-1:       rgba(255,158,191,0.30);
+  --orb-2:       rgba(170,240,209,0.22);
+  --accent:      #ff9ebf;
+  --accent-2:    #aaf0d1;
+  /* ── Unified accent system ── */
+  --accent-color: #ffb7d5;
+  --accent-rgb:   255,183,213;
+  --button-bg:    linear-gradient(135deg, #ff9ebf, #aaf0d1);
+  --text-glow:    rgba(255,183,213,0.55);
+}
+
+/* ── Summer (Vibe) ────────────────────────────────────── */
+[data-theme="summer"] {
+  --bg:          #0d0a00;
+  --bg-2:        #1a1400;
+  --bg-3:        #231b02;
+  --glass:       rgba(20, 14, 2, 0.84);
+  --glass-hover: rgba(30, 21, 3, 0.90);
+  --border:      rgba(251,191,36,0.10);
+  --border-glow: rgba(251,191,36,0.40);
+  --purple:      #fbbf24;
+  --purple-dim:  rgba(251,191,36,0.18);
+  --teal:        #38bdf8;
+  --teal-dim:    rgba(56,189,248,0.12);
+  --amber:       #fb923c;
+  --pink:        #a3e635;
+  --text-1:      #fffbeb;
+  --text-2:      rgba(255,251,235,0.6);
+  --text-3:      rgba(255,251,235,0.3);
+  --orb-1:       rgba(251,191,36,0.28);
+  --orb-2:       rgba(56,189,248,0.22);
+  --accent:      #fbbf24;
+  --accent-2:    #38bdf8;
+  /* ── Unified accent system ── */
+  --accent-color: #fbbf24;
+  --accent-rgb:   251,191,36;
+  --button-bg:    linear-gradient(135deg, #f59e0b, #38bdf8);
+  --text-glow:    rgba(251,191,36,0.5);
+}
+
+/* ── Autumn (Rainy) ───────────────────────────────────── */
+[data-theme="autumn"] {
+  --bg:          #0d0700;
+  --bg-2:        #180e02;
+  --bg-3:        #201303;
+  --glass:       rgba(18, 10, 2, 0.86);
+  --glass-hover: rgba(26, 15, 3, 0.92);
+  --border:      rgba(249,115,22,0.10);
+  --border-glow: rgba(249,115,22,0.38);
+  --purple:      #f97316;
+  --purple-dim:  rgba(249,115,22,0.18);
+  --teal:        #fbbf24;
+  --teal-dim:    rgba(251,191,36,0.12);
+  --amber:       #ef4444;
+  --pink:        #d97706;
+  --text-1:      #fef3c7;
+  --text-2:      rgba(254,243,199,0.6);
+  --text-3:      rgba(254,243,199,0.3);
+  --orb-1:       rgba(249,115,22,0.30);
+  --orb-2:       rgba(251,191,36,0.20);
+  --accent:      #f97316;
+  --accent-2:    #fbbf24;
+  /* ── Unified accent system ── */
+  --accent-color: #fb923c;
+  --accent-rgb:   251,146,60;
+  --button-bg:    linear-gradient(135deg, #f97316, #fbbf24);
+  --text-glow:    rgba(249,115,22,0.5);
+}
+
+/* ── Scream 7 ─────────────────────────────────────────── */
+[data-theme="scream"] {
+  --bg:          #000000;
+  --bg-2:        #080000;
+  --bg-3:        #100000;
+  --glass:       rgba(8, 0, 0, 0.90);
+  --glass-hover: rgba(14, 0, 0, 0.95);
+  --border:      rgba(139,0,0,0.25);
+  --border-glow: rgba(220,38,38,0.55);
+  --purple:      #dc2626;
+  --purple-dim:  rgba(220,38,38,0.18);
+  --teal:        #991b1b;
+  --teal-dim:    rgba(153,27,27,0.15);
+  --amber:       #b91c1c;
+  --pink:        #7f1d1d;
+  --text-1:      #fef2f2;
+  --text-2:      rgba(254,242,242,0.6);
+  --text-3:      rgba(254,242,242,0.28);
+  --radius-card: 4px;
+  --orb-1:       rgba(220,38,38,0.35);
+  --orb-2:       rgba(139,0,0,0.25);
+  --accent:      #dc2626;
+  --accent-2:    #991b1b;
+  /* ── Unified accent system ── */
+  --accent-color: #dc2626;
+  --accent-rgb:   220,38,38;
+  --button-bg:    linear-gradient(135deg, #dc2626, #7f1d1d);
+  --text-glow:    rgba(139,0,0,0.6);
+}
+
+/* ── Theme transition ─────────────────────────────────── */
+html {
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+body {
+  transition: background-color 0.6s ease;
+}
+
+/* ─── Base ───────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply font-sans;
+    background-color: var(--bg);
+    color: var(--text-1);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(var(--accent-rgb), 0.38);
+    color: #fff;
+  }
+
+  /* scrollbar */
+  ::-webkit-scrollbar { width: 3px; }
+  ::-webkit-scrollbar-track { background: var(--bg-2); }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(var(--accent-rgb), 0.45);
+    border-radius: 2px;
+  }
+}
+
+/* ─── Utilities / Components ─────────────────────────────── */
+@layer components {
+
+  /* Glass card */
+  .gc {
+    background: var(--glass);
+    backdrop-filter: blur(var(--blur-glass));
+    -webkit-backdrop-filter: blur(var(--blur-glass));
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    transition: background 0.3s, border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+  }
+  .gc:hover {
+    background: var(--glass-hover);
+    border-color: var(--border-glow);
+    box-shadow: 0 0 32px rgba(var(--accent-rgb), 0.1), 0 0 64px rgba(var(--accent-rgb), 0.04);
+  }
+
+  /* Gradient text */
+  .gt {
+    background: linear-gradient(135deg, var(--purple) 0%, var(--accent-color) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gt-animated {
+    background: linear-gradient(270deg, var(--purple), var(--accent-color), var(--purple), var(--accent-2));
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: grad-shift 7s ease infinite;
+  }
+
+  /* Buttons */
+  .btn-p {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: var(--radius-pill);
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--button-bg);
+    box-shadow: 0 0 20px var(--text-glow);
+    transition: box-shadow 0.3s, transform 0.3s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-p:hover {
+    box-shadow: 0 0 40px rgba(var(--accent-rgb), 0.55), 0 0 80px rgba(var(--accent-rgb), 0.2);
+    transform: translateY(-2px);
+  }
+
+  .btn-g {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 23px;
+    border-radius: var(--radius-pill);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent-color);
+    background: transparent;
+    border: 1px solid rgba(var(--accent-rgb), 0.45);
+    transition: background 0.3s, border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    cursor: pointer;
+  }
+  .btn-g:hover {
+    background: rgba(var(--accent-rgb), 0.1);
+    border-color: rgba(var(--accent-rgb), 0.75);
+    box-shadow: 0 0 20px rgba(var(--accent-rgb), 0.2);
+    transform: translateY(-2px);
+  }
+
+  /* Section wrapper */
+  .section-wrap {
+    @apply relative;
+    z-index: 10;
+    padding: 80px 0;
+
+    @media (min-width: 768px)  { padding: 100px 0; }
+    @media (min-width: 1024px) { padding: 120px 0; }
+  }
+
+  .container-xl {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+
+    @media (min-width: 640px)  { padding: 0 24px; }
+    @media (min-width: 1024px) { padding: 0 32px; }
+  }
+
+  /* Section eyebrow label */
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 12px;
+    display: block;
+  }
+  .eyebrow-purple { color: var(--purple); }
+
+  /* Section heading */
+  .sh {
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    margin-bottom: 16px;
+  }
+
+  /* Divider */
+  .glow-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(var(--accent-rgb), 0.5), transparent);
+    border: none;
+  }
+}
+
+/* ─── Spring theme extras ───────────────────────────────── */
+
+/* Name accent — mint-to-sakura gradient with a SUBTLE glow.
+   Large blur radii cause adjacent letter shadows to merge into
+   a solid luminous block, so we keep the glow tight. */
+[data-theme="spring"] .hero__name-line--accent {
+  background: linear-gradient(135deg, #ff9ebf 0%, #aaf0d1 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  /* Single, tight drop-shadow — readable gradient text + gentle aura */
+  filter: drop-shadow(0 0 6px rgba(255,183,213,0.55)) !important;
+}
+
+/* Buttons — blooming flower aura.
+   Primary button uses a LIGHT gradient background, so text must be dark. */
+[data-theme="spring"] .btn-p {
+  color: rgba(42, 16, 30, 0.90) !important;   /* deep rose for contrast */
+  box-shadow:
+    0 0 16px rgba(255,183,213,0.48),
+    0 0 32px rgba(170,240,209,0.24),
+    0 0 48px rgba(255,250,205,0.12) !important;
+}
+[data-theme="spring"] .btn-p:hover {
+  color: rgba(42, 16, 30, 0.90) !important;
+  box-shadow:
+    0 0 24px rgba(255,183,213,0.65),
+    0 0 50px rgba(170,240,209,0.36),
+    0 0 72px rgba(255,250,205,0.20) !important;
+  transform: translateY(-2px);
+}
+/* Ghost button — use a richer pink so the outline & label are legible */
+[data-theme="spring"] .btn-g {
+  color: #ff9ebf !important;
+  border-color: rgba(255,158,191,0.55) !important;
+  box-shadow:
+    0 0 12px rgba(255,183,213,0.18),
+    inset 0 0 12px rgba(255,183,213,0.04);
+}
+[data-theme="spring"] .btn-g:hover {
+  color: #ff9ebf !important;
+  background: rgba(255,158,191,0.10) !important;
+  border-color: rgba(255,158,191,0.80) !important;
+  box-shadow:
+    0 0 22px rgba(255,183,213,0.32),
+    inset 0 0 16px rgba(255,183,213,0.06);
+}
+
+/* Pearlescent card borders — rainbow shift on hover */
+[data-theme="spring"] .gc {
+  overflow: hidden;
+}
+[data-theme="spring"] .gc::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    rgba(255,183,213,0.42) 0%,
+    rgba(170,240,209,0.32) 25%,
+    rgba(255,250,205,0.38) 50%,
+    rgba(170,240,209,0.32) 75%,
+    rgba(255,183,213,0.42) 100%
+  );
+  background-size: 300% 300%;
+  /* Reveal only the border ring */
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  padding: 1px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: pearl-shift 5s ease infinite;
+  animation-play-state: paused;
+}
+[data-theme="spring"] .gc:hover::before {
+  opacity: 1;
+  animation-play-state: running;
+}
+@keyframes pearl-shift {
+  0%   { background-position: 0%   50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0%   50%; }
+}
+
+/* ─── Summer theme extras ───────────────────────────────── */
+
+/* Name accent — golden sunburn glow */
+[data-theme="summer"] .hero__name-line--accent {
+  filter:
+    drop-shadow(0 0 10px rgba(255,165,0,0.80))
+    drop-shadow(0 0 26px rgba(251,191,36,0.45))
+    drop-shadow(0 0 48px rgba(245,158,11,0.20)) !important;
+}
+
+/* Card sun-flare spotlight: cursor position injected via JS --sun-x/--sun-y */
+[data-theme="summer"] .gc {
+  overflow: hidden;  /* clip flare to card bounds */
+}
+[data-theme="summer"] .gc::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    190px circle at var(--sun-x, -500px) var(--sun-y, -500px),
+    rgba(251,191,36,0.18),
+    rgba(251,191,36,0.06) 50%,
+    transparent 72%
+  );
+  pointer-events: none;
+  z-index: 2;
+  transition: background 0.08s linear;
+}
+
+/* ─── Scream theme extras ────────────────────────────────── */
+[data-theme="scream"] {
+  /* Animated gradient text → static for horror effect */
+  .gt-animated { animation: none !important; }
+
+  /* Buttons — knife-edge radius */
+  .btn-p { border-radius: 3px !important; }
+  .btn-g { border-radius: 3px !important; }
+
+  /* Section heading glitch */
+  .sh { animation: scream-glitch 9s infinite; }
+
+  /* ── Glass cards — knife-edge style ── */
+  .gc {
+    border-radius: 3px !important;
+    border: 1px solid rgba(139,0,0,0.5) !important;
+    box-shadow:
+      0 0 0 0.5px rgba(220,38,38,0.18),
+      0 1px 0 rgba(255,50,50,0.12),
+      0 -1px 0 rgba(255,50,50,0.08),
+      0 0 22px rgba(100,0,0,0.18),
+      inset 0 1px 0 rgba(255,60,60,0.06) !important;
+    transition: border-color 0.2s, box-shadow 0.2s !important;
+  }
+  .gc:hover {
+    border-color: rgba(220,38,38,0.75) !important;
+    box-shadow:
+      0 0 0 0.5px rgba(220,38,38,0.35),
+      0 0 32px rgba(139,0,0,0.28),
+      0 0 8px rgba(220,38,38,0.14),
+      inset 0 1px 0 rgba(255,60,60,0.10) !important;
+  }
+
+  /* ── Tech tags — red flicker ── */
+  .tl-tag, .hero__tag {
+    color: rgba(220,38,38,0.72) !important;
+    border-color: rgba(139,0,0,0.32) !important;
+    background: rgba(139,0,0,0.06) !important;
+  }
+  .tl-tag:nth-child(odd)  { animation: scream-flicker 7s 0.3s  infinite; }
+  .tl-tag:nth-child(even) { animation: scream-flicker 9s 1.8s  infinite; }
+  .hero__tag:nth-child(3n)   { animation: scream-flicker 6s 0.7s  infinite; }
+  .hero__tag:nth-child(3n+1) { animation: scream-flicker 11s 2.2s infinite; }
+
+  /* ── Project pills ── */
+  .tl-project-pill {
+    background: rgba(139,0,0,0.14) !important;
+    border-color: rgba(220,38,38,0.35) !important;
+    color: rgba(255,80,80,0.9) !important;
+    animation: scream-flicker 8s 1s infinite;
+  }
+}
+
+/* Scream-specific keyframes */
+@keyframes scream-glitch {
+  0%, 85%, 100% { transform: translate(0); filter: none; opacity: 1; }
+  87% { transform: translate(-3px, 1px); filter: hue-rotate(8deg) saturate(1.8); }
+  89% { transform: translate(3px, -2px); filter: hue-rotate(-8deg) brightness(1.3); }
+  91% { transform: translate(-1px, 2px); filter: saturate(2.2); opacity: 0.85; }
+  93% { transform: translate(2px, 0);   filter: none; }
+  95% { transform: translate(0); }
+}
+
+@keyframes scream-flicker {
+  0%, 88%, 100% { opacity: 1; }
+  89%  { opacity: 0.25; }
+  90%  { opacity: 1; }
+  92%  { opacity: 0.6; }
+  93%  { opacity: 1; }
+}
+
+/* ─── Keyframes ──────────────────────────────────────────── */
+@keyframes grad-shift {
+  0%,100% { background-position: 0% 50%; }
+  50%      { background-position: 100% 50%; }
+}
+
+@keyframes orb-1 {
+  0%,100% { transform: translate(0,0) scale(1); }
+  40%     { transform: translate(100px,80px) scale(1.12); }
+  70%     { transform: translate(-60px,120px) scale(0.92); }
+}
+@keyframes orb-2 {
+  0%,100% { transform: translate(0,0) scale(1); }
+  35%     { transform: translate(-120px,-80px) scale(1.18); }
+  65%     { transform: translate(80px,-40px) scale(0.9); }
+}
+@keyframes orb-3 {
+  0%,100% { transform: translate(-50%,-50%) scale(1);   opacity:.45; }
+  50%     { transform: translate(-50%,-50%) scale(1.35); opacity:.7; }
+}
+@keyframes particle-drift {
+  0%,100% { transform: translate(0,0);      opacity:.5; }
+  33%     { transform: translate(30px,-55px); opacity:.85; }
+  66%     { transform: translate(-25px,35px); opacity:.3; }
+}
+@keyframes float {
+  0%,100% { transform: translateY(0px); }
+  50%     { transform: translateY(-14px); }
+}
+@keyframes glow-pulse {
+  0%   { box-shadow: 0 0 20px rgba(var(--accent-rgb),.3), 0 0 40px rgba(var(--accent-rgb),.1); }
+  100% { box-shadow: 0 0 45px rgba(var(--accent-rgb),.6), 0 0 90px rgba(var(--accent-rgb),.2); }
+}
+@keyframes ring-spin { to { transform: rotate(360deg); } }
+@keyframes badge-pop {
+  0%   { opacity:0; transform: scale(.7) translateY(8px); }
+  100% { opacity:1; transform: scale(1) translateY(0); }
+}
+@keyframes cursor-trail {
+  0%   { transform:translate(-50%,-50%) scale(0.8); opacity:.9; }
+  100% { transform:translate(-50%,-50%) scale(1.2); opacity:0; }
+}
+@keyframes scan {
+  0%   { top:-4px; opacity:.6; }
+  100% { top:100%; opacity:0; }
+}
+@keyframes glitch {
+  0%,88%,100% { transform:translate(0); clip-path:none; }
+  90% { transform:translate(-3px,1px); clip-path:inset(10% 0 80% 0); }
+  92% { transform:translate(3px,-1px); clip-path:inset(60% 0 20% 0); }
+  94% { transform:translate(-1px,2px); clip-path:inset(40% 0 40% 0); }
+  96% { transform:translate(0); clip-path:none; }
+}
+@keyframes tag-in {
+  from { opacity:0; transform:translateY(12px) scale(.94); }
+  to   { opacity:1; transform:translateY(0) scale(1); }
+}
