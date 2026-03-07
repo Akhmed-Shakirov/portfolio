@@ -7,6 +7,9 @@
     "hire": "Связаться"
   },
   "hero": {
+    "name_surname": "Шакиров",
+    "name_firstname": "Ахмед",
+    "name_patronymic": "Байрамбаевич",
     "status": "Открыт к новым вызовам",
     "role": "Senior Frontend Team Lead",
     "specialization": "Vue & Nuxt Специалист",

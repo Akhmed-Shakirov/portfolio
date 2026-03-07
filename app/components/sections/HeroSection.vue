@@ -18,11 +18,11 @@
           </span>
         </div>
 
-        <!-- Name -->
+        <!-- Name: ru/kk — full (3 lines), en — no patronymic (2 lines) -->
         <h1 class="hero__name">
-          <span class="hero__name-line">Шакиров</span>
-          <span class="hero__name-line hero__name-line--accent">Ахмед</span>
-          <span class="hero__name-line">Байрамбаевич</span>
+          <span class="hero__name-line">{{ t('hero.name_surname') }}</span>
+          <span class="hero__name-line hero__name-line--accent">{{ t('hero.name_firstname') }}</span>
+          <span v-if="t('hero.name_patronymic')" class="hero__name-line">{{ t('hero.name_patronymic') }}</span>
         </h1>
 
         <!-- Role -->

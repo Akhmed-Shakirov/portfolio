@@ -7,6 +7,9 @@
     "hire": "Hire me"
   },
   "hero": {
+    "name_surname": "Shakirov",
+    "name_firstname": "Akhmed",
+    "name_patronymic": "",
     "status": "Open to new challenges",
     "role": "Senior Frontend Team Lead",
     "specialization": "Vue & Nuxt Specialist",
